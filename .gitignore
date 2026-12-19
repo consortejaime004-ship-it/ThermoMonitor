@@ -1,0 +1,20 @@
+# Executáveis e objectos de compilação
+/monitor
+/testes
+*.exe
+*.o
+*.obj
+*.out
+
+# Resultados locais e ficheiros temporários dos testes
+/alarmes.log
+/relatorio.txt
+/teste_temporario.log
+/teste_temporario.txt
+/teste_invalido.csv
+
+# Definições e metadados locais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
